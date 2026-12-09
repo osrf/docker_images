@@ -1,4 +1,4 @@
-FROM ubuntu:resolute-20261006
+FROM ubuntu:resolute-20261123
 
 # setup timezone
 RUN echo 'Etc/UTC' > /etc/timezone && \
